@@ -1,0 +1,24 @@
+name: Landing Page
+modelClass: Visdat\PageBuilder\Models\LandingPage
+form:
+  fields:
+    title:
+      label: Title
+      span: left
+    slug:
+      label: Slug
+      span: right
+    is_published:
+      label: Published
+      type: switch
+      span: storm
+  tabs:
+    fields:
+      layout_json:
+        tab: Builder
+        type: partial
+        path: $/visdat/pagebuilder/controllers/landingpages/_builder_canvas.htm
+      _toolbar:
+        tab: Builder
+        type: partial
+        path: $/visdat/pagebuilder/controllers/landingpages/_builder_toolbar.htm

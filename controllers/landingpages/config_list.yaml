@@ -1,0 +1,13 @@
+list:
+  columns:
+    title:
+      label: Title
+      searchable: true
+    slug:
+      label: Slug
+    is_published:
+      label: Published
+      type: switch
+    updated_at:
+      label: Updated
+      type: datetime

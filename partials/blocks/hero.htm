@@ -1,0 +1,11 @@
+<section class="hero">
+  <div class="hero-body">
+    <div class="container">
+      <h1 class="title">{{ props.title|default('Your Big Headline') }}</h1>
+      <p class="subtitle">{{ props.subtitle|default('Short value prop goes here.') }}</p>
+      {% if props.button_text %}
+        <a href="{{ props.button_url|default('#') }}" class="btn btn-primary">{{ props.button_text }}</a>
+      {% endif %}
+    </div>
+  </div>
+</section>

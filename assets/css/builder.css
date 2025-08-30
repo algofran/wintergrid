@@ -1,0 +1,15 @@
+/* Styles for the PageBuilder drag‑and‑drop editor */
+.grid-stack {
+  background: #f7f7f9;
+  min-height: 60vh;
+}
+
+.grid-stack-item-content {
+  border: 1px dashed #aaa;
+  padding: 16px;
+  background: #fff;
+}
+
+.pb-block-toolbar {
+  margin-bottom: 8px;
+}
